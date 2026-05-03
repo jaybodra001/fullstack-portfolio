@@ -70,8 +70,9 @@ export default function Hero() {
             View Projects <FiArrowRight />
           </a>
           <a
-            href="/with-u-jay-resume.pdf"
-            download="Jay_Bodra_Resume.pdf"
+            href="/resume.html"
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn-outline"
           >
             Download CV <FiDownload />

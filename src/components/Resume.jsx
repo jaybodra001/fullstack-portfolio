@@ -2,7 +2,7 @@ import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { FiDownload, FiEye, FiFileText } from 'react-icons/fi'
 
-const PDF_PATH = '/with-u-jay-resume.pdf'
+const PDF_PATH = '/resume.html'
 
 export default function Resume() {
   const ref    = useRef(null)
@@ -48,10 +48,11 @@ export default function Resume() {
             </a>
             <a
               href={PDF_PATH}
-              download="Jay_Bodra_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-accent"
             >
-              <FiDownload /> Download
+              <FiDownload /> Save as PDF
             </a>
           </div>
         </motion.div>

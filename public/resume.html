@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jay Bodra — Resume</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.5;
+      color: #1a1a1a;
+      background: #fff;
+    }
+
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 48px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #111;
+    }
+    .header h1 {
+      font-size: 28pt;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 7px;
+      letter-spacing: 0.5px;
+    }
+    .contact {
+      font-size: 9.5pt;
+      color: #333;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 6px 4px;
+    }
+    .contact a { color: #1a56db; text-decoration: none; }
+    .sep { color: #bbb; margin: 0 6px; }
+
+    /* Section */
+    .section { margin-bottom: 18px; }
+    .section-title {
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #111;
+      border-bottom: 1.5px solid #111;
+      padding-bottom: 3px;
+      margin-bottom: 11px;
+    }
+
+    /* Summary */
+    .summary p { font-size: 10pt; color: #222; line-height: 1.65; }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      row-gap: 5px;
+      font-size: 10pt;
+    }
+    .skill-label { font-weight: 700; color: #111; padding-right: 8px; }
+    .skill-value { color: #333; }
+
+    /* Experience */
+    .entry { margin-bottom: 14px; }
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+    .entry-title { font-size: 10.5pt; font-weight: 700; color: #111; }
+    .entry-date  { font-size: 9.5pt; color: #444; white-space: nowrap; }
+    .entry-sub   { font-size: 9.5pt; color: #555; margin-bottom: 5px; }
+    .entry ul    { padding-left: 17px; margin-top: 4px; }
+    .entry ul li { font-size: 10pt; color: #222; margin-bottom: 3px; line-height: 1.5; }
+
+    /* Projects */
+    .project { margin-bottom: 12px; }
+    .project-name  { font-weight: 700; font-size: 10.5pt; color: #111; }
+    .project-stack { font-size: 9pt; color: #555; margin-bottom: 2px; }
+    .project-link  { font-size: 9pt; margin-bottom: 3px; }
+    .project-link a { color: #1a56db; text-decoration: none; }
+    .project-desc  { font-size: 10pt; color: #222; line-height: 1.55; }
+    .project-divider { border: none; border-top: 1px dashed #ddd; margin: 10px 0; }
+
+    /* Education */
+    .edu-row { display: flex; justify-content: space-between; align-items: baseline; }
+    .edu-name   { font-weight: 700; font-size: 10.5pt; color: #111; }
+    .edu-date   { font-size: 9.5pt; color: #444; }
+    .edu-detail { font-size: 9.5pt; color: #555; margin-top: 2px; }
+
+    /* Certs */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 24px;
+    }
+    .cert-item { font-size: 10pt; color: #222; }
+    .cert-item::before { content: '• '; color: #888; }
+
+    /* Print button */
+    .print-btn {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      background: #111;
+      color: #fff;
+      border: none;
+      padding: 10px 22px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 7px;
+      cursor: pointer;
+      letter-spacing: 0.03em;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+      z-index: 999;
+    }
+    .print-btn:hover { background: #333; }
+
+    @media print {
+      .print-btn { display: none; }
+      .page { padding: 0; max-width: 100%; }
+      body { background: #fff; }
+      a { color: #1a56db !important; }
+      @page { size: A4; margin: 12mm 14mm; }
+    }
+  </style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()">⬇ Save as PDF</button>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Jay Bodra</h1>
+    <div class="contact">
+      <span>+91-9313346030</span>
+      <span class="sep">|</span>
+      <a href="mailto:jaybodra31@gmail.com">jaybodra31@gmail.com</a>
+      <span class="sep">|</span>
+      <a href="https://linkedin.com/in/jaybodra31" target="_blank">linkedin.com/in/jaybodra31</a>
+      <span class="sep">|</span>
+      <span>Surat, Gujarat, India</span>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="section summary">
+    <div class="section-title">Summary</div>
+    <p>
+      MERN Stack Developer with 3+ years of experience building scalable and secure web applications.
+      Skilled in React.js, Node.js, Express.js, and MongoDB, with strong expertise in REST API development,
+      JWT authentication, and performance optimization. Focused on clean code, responsive UI, and reliable
+      delivery in agile teams. <strong>Projects Shipped: 6+</strong>
+    </p>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <span class="skill-label">Languages</span>
+      <span class="skill-value">JavaScript, TypeScript, C#, HTML5, CSS3, SQL</span>
+
+      <span class="skill-label">Frontend</span>
+      <span class="skill-value">React.js, Next.js, Redux, Tailwind CSS, Bootstrap, SASS, jQuery, AJAX</span>
+
+      <span class="skill-label">Backend</span>
+      <span class="skill-value">Node.js, Express.js, REST APIs, JWT Authentication, Socket.io, PHP</span>
+
+      <span class="skill-label">Databases</span>
+      <span class="skill-value">MongoDB, MySQL, PostgreSQL, SQL Server, Redis, Elasticsearch</span>
+
+      <span class="skill-label">Mobile &amp; Cloud</span>
+      <span class="skill-value">Ionic, Capacitor, AWS, Azure, Firebase</span>
+
+      <span class="skill-label">Tools</span>
+      <span class="skill-value">Git, GitHub, VS Code, Postman, Chrome DevTools, CI/CD</span>
+
+      <span class="skill-label">Methodologies</span>
+      <span class="skill-value">Agile, Scrum, TDD, BDD</span>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Full Stack Developer</span>
+        <span class="entry-date">Feb 2025 – Present</span>
+      </div>
+      <div class="entry-sub">ITCode Infotech &nbsp;·&nbsp; Surat, Gujarat</div>
+      <ul>
+        <li>Develop and maintain scalable MERN stack applications for client and product-based systems.</li>
+        <li>Build and optimize secure REST APIs with JWT authentication and role-based authorization.</li>
+        <li>Delivered key modules for a Residency Management System: resident data, maintenance, gate pass, staff entry, and notifications.</li>
+        <li>Improve application performance and UI responsiveness to ensure a smooth user experience.</li>
+        <li>Collaborate in an agile team to deliver high-quality features within deadlines.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Junior Web Developer</span>
+        <span class="entry-date">Jan 2023 – Jan 2025</span>
+      </div>
+      <div class="entry-sub">RightOne IT &nbsp;·&nbsp; Surat, Gujarat</div>
+      <ul>
+        <li>Built responsive web applications using React.js, JavaScript, and PHP.</li>
+        <li>Developed CRUD-based systems and integrated REST APIs for multiple client projects.</li>
+        <li>Designed user interfaces and handled API integrations for seamless functionality.</li>
+        <li>Strengthened debugging and problem-solving skills through real-world project work.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="section-title">Projects &nbsp;(6+ Shipped)</div>
+
+    <div class="project">
+      <div class="project-name">Analah Fund Management System</div>
+      <div class="project-stack">Next.js · Node.js · Express.js · MongoDB</div>
+      <div class="project-link">🔗 <a href="https://frontend.analahasset.com" target="_blank">frontend.analahasset.com</a></div>
+      <div class="project-desc">A stock and investment portfolio management platform for fund operations and client servicing. Built modules for share transfers, inquiry handling, meeting scheduling, and secure REST APIs with a responsive frontend.</div>
+    </div>
+
+    <hr class="project-divider" />
+
+    <div class="project">
+      <div class="project-name">TradeUnlisted Platform</div>
+      <div class="project-stack">React.js · Node.js · Express.js · MongoDB · REST APIs</div>
+      <div class="project-link">🔗 <a href="https://tradeunlisted.com" target="_blank">tradeunlisted.com</a></div>
+      <div class="project-desc">A web platform for trading unlisted shares with reusable React components, real-time data handling, and optimized frontend performance through lazy loading and secure API communication.</div>
+    </div>
+
+    <hr class="project-divider" />
+
+    <div class="project">
+      <div class="project-name">INOut Residency Management System <span style="font-weight:400;font-size:9.5pt;">(Web + App)</span></div>
+      <div class="project-stack">React.js · Node.js · Express.js · MongoDB · Ionic · Capacitor</div>
+      <div class="project-link">🔗 <a href="https://www.inoutnow.com" target="_blank">inoutnow.com</a></div>
+      <div class="project-desc">A complete residency management platform for residents and admins, with modules for gate pass, staff entry, maintenance, and notifications across web and mobile.</div>
+    </div>
+
+    <hr class="project-divider" />
+
+    <div class="project">
+      <div class="project-name">DSkyLink</div>
+      <div class="project-stack">React.js · Next.js · Node.js · Express.js · MongoDB · AWS</div>
+      <div class="project-link">🔗 <a href="https://www.dskylink.com" target="_blank">dskylink.com</a></div>
+      <div class="project-desc">A scalable corporate website for an IT solutions company, focused on SEO, performance, and lead generation through dynamic service modules and client inquiry workflows.</div>
+    </div>
+
+    <hr class="project-divider" />
+
+    <div class="project">
+      <div class="project-name">Bus Ticket Booking System</div>
+      <div class="project-stack">HTML · CSS · JavaScript · Bootstrap · jQuery · PHP · Azure Pay API · Gmail API</div>
+      <div class="project-desc">A web-based booking platform with user authentication, seat selection, real-time reservations, secure payments via Azure Pay API, and an admin panel for managing buses and routes.</div>
+    </div>
+
+    <hr class="project-divider" />
+
+    <div class="project">
+      <div class="project-name">Employee Management System</div>
+      <div class="project-stack">React.js · Tailwind CSS · PHP · MySQL · REST APIs</div>
+      <div class="project-desc">A responsive employee management app with full CRUD operations, reusable React components, and a PHP/MySQL backend connected through secure REST API endpoints.</div>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-row">
+      <span class="edu-name">Bachelor of Computer Applications (BCA)</span>
+      <span class="edu-date">2020 – 2023</span>
+    </div>
+    <div class="edu-detail">Vivekanand College, VNSGU University</div>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="section">
+    <div class="section-title">Certifications</div>
+    <div class="cert-grid">
+      <span class="cert-item">Postman API Fundamentals Student Expert — Postman</span>
+      <span class="cert-item">Java Programming — Great Learning</span>
+      <span class="cert-item">Introduction to JavaScript — Great Learning</span>
+      <span class="cert-item">React.js for Beginners — SimpliLearn | SkillUp</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
