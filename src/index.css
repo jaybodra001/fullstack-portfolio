@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Theme tokens (RGB channels for Tailwind opacity support) ── */
+:root {
+  --color-bg:        248 249 250;   /* #f8f9fa */
+  --color-bg-card:   255 255 255;   /* #ffffff */
+  --color-bg-darker: 240 242 245;   /* #f0f2f5 */
+  --color-accent:    212 165 0;     /* #d4a500 — readable on light */
+  --color-fg:        14  14  14;    /* #0e0e0e */
+  --color-muted:     100 116 139;   /* slate-500 */
+}
+
+.dark {
+  --color-bg:        14  14  14;    /* #0e0e0e */
+  --color-bg-card:   26  26  26;    /* #1a1a1a */
+  --color-bg-darker: 21  21  21;    /* #151515 */
+  --color-accent:    242 224 0;     /* #f2e000 */
+  --color-fg:        255 255 255;
+  --color-muted:     148 163 184;   /* slate-400 */
+}
+
+/* ── Base ── */
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-bg text-fg font-main overflow-x-hidden leading-relaxed;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  a { text-decoration: none; color: inherit; }
+}
+
+/* ── Reusable component classes ── */
+@layer components {
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3
+           bg-accent text-bg font-bold rounded-2xl
+           transition-all duration-300
+           hover:-translate-y-0.5 hover:shadow-[0_4px_20px_rgb(var(--color-accent)/0.35)];
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-7 py-3
+           border-2 border-accent text-accent font-medium rounded-2xl
+           transition-all duration-300
+           hover:bg-accent hover:text-bg;
+  }
+
+  .section-title {
+    @apply font-code text-3xl font-bold mb-12 text-fg;
+  }
+
+  .section-title span {
+    @apply text-accent;
+  }
+}
+
+/* ── Lenis smooth-scroll ── */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
